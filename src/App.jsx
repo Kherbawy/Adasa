@@ -6,7 +6,7 @@ import Home from './Components/Home/Home';
 import Blog from './Components/Blog/Blog';
 import About from './Components/About/About';
 import Notfound from './Components/Notfound/Notfound';
-import Blogdetails from './Components/Blogdetails/Blogdetails';
+import Blogdetails from './Components/BlogDetails/BlogDetails';
 
 const router = createBrowserRouter([
   {
@@ -18,7 +18,7 @@ const router = createBrowserRouter([
       { path: "*", element: <Notfound /> }
     ]
   }
-])
+], { basename: "/Adasa" })
 
 
 function App() {
