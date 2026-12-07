@@ -1,0 +1,66 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import "flowbite/src/themes/default";
+@plugin "flowbite/plugin";
+@source "../node_modules/flowbite";
+
+
+body {
+    font-family: "Tajawal", sans-serif;
+}
+
+img {
+    width: 100%;
+    display: block;
+
+}
+
+
+
+.main-color {
+    color: rgb(239, 98, 16);
+}
+
+
+.ahlanbtn {
+    background-color: rgba(255, 166, 0, 0.088);
+}
+
+.active {
+    @apply bg-amber-600 rounded-3xl text-white
+}
+
+
+
+.container {
+    @apply w-[80%] mx-auto
+}
+
+.row {
+    @apply flex flex-wrap
+}
+
+@layer components {
+
+    .main-text {
+        color: #737373;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6,
+    p {
+        color: white;
+    }
+
+    input:focus,
+    textarea:focus {
+        outline: none;
+    }
+
+
+
+}
